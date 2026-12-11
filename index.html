@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luis Xavier Macías | Portafolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <img src="img/perfil.png" alt="Luis Xavier Macias Flores">
+            <div class="logo-text-wrapper">
+                <span class="logo-subtitle">Portafolio</span>
+                <span class="logo-title">Luis Xavier Macias Flores</span>
+            </div>
+        </a>
+        
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <div class="nav-links desktop-menu">
+            <a href="#proyectos">Proyectos</a>
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="https://linkedin.com/in/luis-xavier-macias-flores-552183403" target="_blank" class="btn-contacto"><i class="fab fa-linkedin"></i> Contacto</a>
+        </div>
+    </nav>
+
+    <div class="offcanvas" id="offcanvas-menu">
+        <div class="offcanvas-header">
+            <span class="logo-text">LM.</span>
+            <button class="close-menu" id="close-menu" aria-label="Cerrar menú">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="offcanvas-links">
+            <a href="#proyectos"><i class="fas fa-folder"></i> Proyectos</a>
+            <a href="#sobre-mi"><i class="fas fa-user"></i> Sobre mí</a>
+            <a href="https://linkedin.com/in/luis-xavier-macias-flores-552183403" target="_blank" class="btn-contacto"><i class="fab fa-linkedin"></i> Contacto</a>
+        </div>
+    </div>
+    
+    <div class="overlay" id="overlay"></div>
+
+    <section id="proyectos" class="section">
+        <div class="section-header">
+            <h2>Proyectos Destacados</h2>
+            <p>Una selección de los sistemas y aplicaciones que he desarrollado.</p>
+        </div>
+
+        <div class="grid-proyectos">
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/sgi.png" alt="Sistema de Gestión Integral" onerror="this.src='https://via.placeholder.com/600x400/e2e8f0/0f172a?text=Captura+SGI'">
+                </div>
+                <div class="card-content">
+                    <h3>Sistema de Gestión Integral (ISO 45001)</h3>
+                    <p>Plataforma para la gestión de seguridad y salud en el trabajo. Incluye dashboard interactivo, cálculo de matrices de riesgo y exportación de reportes.</p>
+                    <div class="tags">
+                        <span class="tag">Laravel</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Bootstrap</span>
+                    </div>
+                    <a href="LINK_A_TU_REPO" target="_blank" class="card-link">Ver Repositorio <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/javdan.png" alt="JAVDAN CRM" onerror="this.src='https://via.placeholder.com/600x400/e2e8f0/0f172a?text=Captura+JAVDAN'">
+                </div>
+                <div class="card-content">
+                    <h3>JAVDAN - CRM & Asistente IA</h3>
+                    <p>Sitio web corporativo y panel administrativo. Implementación de asistente virtual con Inteligencia Artificial (Groq y RAG) para atención al cliente.</p>
+                    <div class="tags">
+                        <span class="tag">Laravel</span>
+                        <span class="tag">Filament</span>
+                        <span class="tag">IA / RAG</span>
+                    </div>
+                    <a href="LINK_A_TU_REPO" target="_blank" class="card-link">Ver Repositorio <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/eventos.png" alt="Sistema de Eventos" onerror="this.src='https://via.placeholder.com/600x400/e2e8f0/0f172a?text=Captura+Eventos'">
+                </div>
+                <div class="card-content">
+                    <h3>Sistema de Gestión de Eventos</h3>
+                    <p>Plataforma integral para gestión de eventos y reserva de entradas (API REST + Panel Web + App Móvil).</p>
+                    <div class="tags">
+                        <span class="tag">ASP.NET Core</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">SQL Server</span>
+                        <span class="tag">React Native</span>
+                    </div>
+                    <a href="LINK_A_TU_REPO" target="_blank" class="card-link">Ver Repositorio <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/task.png" alt="TaskTracker" onerror="this.src='https://via.placeholder.com/600x400/e2e8f0/0f172a?text=Captura+TaskTracker'">
+                </div>
+                <div class="card-content">
+                    <h3>Seguimiento de Tareas</h3>
+                    <p>Plataforma para asignación y seguimiento de tareas con roles de usuario y procesamiento de imágenes para evidencias.</p>
+                    <div class="tags">
+                        <span class="tag">Laravel</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">React Native</span>
+                        <span class="tag">MySQL</span>
+                    </div>
+                    <a href="LINK_A_TU_REPO" target="_blank" class="card-link">Ver Repositorio <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre-mi" class="section bg-light">
+        <div class="section-header">
+            <h2>Sobre mí</h2>
+        </div>
+        <div class="about-content">
+            <p>Ingeniero en Sistemas Computacionales con experiencia practica en el ciclo completo de desarrollo de software. Me apasiona resolver problemas complejos mediante código limpio y arquitecturas escalables.</p>
+            <div class="skills-list">
+                <span><i class="fab fa-php"></i> PHP / Laravel</span>
+                <span><i class="fab fa-microsoft"></i> C# / .NET Core</span>
+                <span><i class="fab fa-react"></i> React Native</span>
+                <span><i class="fas fa-database"></i> SQL Server / MySQL</span>
+                <span><i class="fas fa-network-wired"></i> Redes / Linux</span>
+                <span><i class="fas fa-robot"></i> IA / RAG</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Luis Xavier Macias Flores. Construido con HTML, CSS y JS.</p>
+    </footer>
+
+        <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.getElementById('menu-toggle');
+            const closeMenuBtn = document.getElementById('close-menu');
+            const offcanvas = document.getElementById('offcanvas-menu');
+            const overlay = document.getElementById('overlay');
+
+            function openMenu() {
+                offcanvas.classList.add('open');
+                overlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeMenu() {
+                offcanvas.classList.remove('open');
+                overlay.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+
+            menuToggle.addEventListener('click', openMenu);
+            closeMenuBtn.addEventListener('click', closeMenu);
+            overlay.addEventListener('click', closeMenu);
+
+            const navLinks = offcanvas.querySelectorAll('a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', closeMenu);
+            });
+        });
+    </script>
+
+</body>
+</html>
